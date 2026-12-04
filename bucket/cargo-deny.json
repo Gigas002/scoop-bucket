@@ -1,13 +1,13 @@
 {
-    "version": "0.22.2",
+    "version": "0.22.3",
     "description": "Cargo plugin for linting your dependencies: licenses, bans, advisories and sources",
     "homepage": "https://github.com/EmbarkStudios/cargo-deny",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.2/cargo-deny-0.22.2-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "da696b3647f5a661d599807cadb13ed120e56fb421ee3ef113082c274194572c",
-            "extract_dir": "cargo-deny-0.22.2-x86_64-pc-windows-msvc"
+            "url": "https://github.com/EmbarkStudios/cargo-deny/releases/download/0.22.3/cargo-deny-0.22.3-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "244ce1116e926a0c16dec32fffcaac92f6580c14768c8609c3be6861291d724c",
+            "extract_dir": "cargo-deny-0.22.3-x86_64-pc-windows-msvc"
         }
     },
     "bin": "cargo-deny.exe",
